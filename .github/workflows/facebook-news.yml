@@ -1,0 +1,96 @@
+# Fills ANC's News feed (data.json) with the latest posts from the ANC Facebook Page.
+# Runs every hour, and any time you press "Run workflow" on the Actions tab.
+#
+# Needs two repository settings (Settings › Secrets and variables › Actions):
+#   Secret   FB_PAGE_TOKEN  – the ANC Page's access token (never put this in the app or in a file)
+#   Variable FB_PAGE_ID     – the ANC Page's ID number
+#
+# Writes data.json in the same format the app's News screen already reads:
+#   { "items": [ { "id", "title", "description", "image", "linkURL" }, ... ] }
+
+name: Facebook news feed
+
+on:
+  schedule:
+    - cron: "17 * * * *"   # every hour, at 17 minutes past
+  workflow_dispatch: {}     # "Run workflow" button
+
+permissions:
+  contents: write
+
+concurrency:
+  group: facebook-news
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download the latest Page posts
+        env:
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          FB_PAGE_ID: ${{ vars.FB_PAGE_ID }}
+        run: |
+          python3 - <<'PY'
+          import json, os, sys, urllib.error, urllib.parse, urllib.request
+
+          token = os.environ.get("FB_PAGE_TOKEN", "").strip()
+          page_id = os.environ.get("FB_PAGE_ID", "").strip()
+          if not token or not page_id:
+              sys.exit("FB_PAGE_TOKEN secret or FB_PAGE_ID variable is missing")
+
+          params = urllib.parse.urlencode({
+              "fields": "id,message,full_picture,permalink_url,created_time",
+              "limit": "25",
+              "access_token": token,
+          })
+          url = f"https://graph.facebook.com/v27.0/{page_id}/published_posts?{params}"
+          try:
+              with urllib.request.urlopen(url, timeout=30) as r:
+                  posts = json.load(r).get("data", [])
+          except urllib.error.HTTPError as e:
+              # Print Facebook's error (it never contains the token) and keep the old feed.
+              sys.exit(f"Facebook returned {e.code}: {e.read().decode(errors='replace')[:500]}")
+
+          items = []
+          for p in posts:
+              text = (p.get("message") or "").strip()
+              if not text and not p.get("full_picture"):
+                  continue   # skip empty shares
+              lines = [l.strip() for l in text.splitlines() if l.strip()]
+              first = lines[0] if lines else "ANC News"
+              # Title: first line (shortened); description: the rest of the post.
+              title = first if len(first) <= 90 else first[:87].rstrip() + "…"
+              rest = "\n".join(lines[1:]) if len(first) <= 90 else text
+              items.append({
+                  "id": p["id"],
+                  "title": title,
+                  "description": rest,
+                  "image": p.get("full_picture") or "",
+                  "linkURL": p.get("permalink_url"),
+              })
+              if len(items) == 15:
+                  break
+
+          if not items:
+              sys.exit("No posts came back; keeping the existing feed")
+
+          with open("data.json", "w", encoding="utf-8") as f:
+              json.dump({"items": items}, f, ensure_ascii=False, indent=2)
+              f.write("\n")
+          print(f"Wrote {len(items)} posts")
+          PY
+
+      - name: Save data.json if it changed
+        run: |
+          if git diff --quiet -- data.json; then
+            echo "No new posts"
+          else
+            git config user.name "ANC News Bot"
+            git config user.email "actions@users.noreply.github.com"
+            git add data.json
+            git commit -m "Update news from Facebook"
+            git push
+          fi
