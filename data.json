@@ -1,244 +1,109 @@
-[
-  {
-    "title": "Registration is Open!",
-    "description": "We'd love for YOU to #BeASun!  Register for Summer and/or Fall classes!  Come by, call 870-838-2955 or visit www.anc.edu/register.",
-    "image": "https://i.imgur.com/4o43wLj.jpg"
-  },  
-  {
-    "title": "Registration is Open!",
-    "description": "We'd love for YOU to #BeASun!  Register for Summer and/or Fall classes!  Come by, call 870-838-2955 or visit www.anc.edu/register.",
-    "image": "https://i.imgur.com/9bDfNX6.jpg"
-  },  
-  {
-    "title": "Wellness Wednesday!",
-    "description": "Stop by the Sunshine Grille from 9 AM–1 PM to discover simple swaps that can help you make healthier choices every day.",
-    "image": "https://i.imgur.com/m5k4Nhn.jpg"
-  },  
-  {
-    "title": "Walk A Mile!",
-    "description": "Step into someone else’s shoes and take a walk that matters. Join us for ANC’s Walk-a-Mile on Friday, April 24, from 11am–1pm on the main campus in Blytheville.",
-    "image": "https://i.imgur.com/V1Jm541.jpg"
-  },  
-  {
-    "title": "It’s your lucky day!",
-    "description": "Join us for ANC’s St. Patrick’s Day Celebration on March 17, 2026, from 9am–1pm in the Sunshine Grille.",
-    "image": "https://i.imgur.com/gbfU0d3.jpg"
-  },  
-  {
-    "title": "Wellness Wednesday at ANC!",
-    "description": "Join us for Wellness Wednesday on March 11, 2026, from 9am–1pm in the Sunshine Grille",
-    "image": "https://i.imgur.com/rPKjYzg.jpg"
-  },  
-  {
-    "title": "Wellness Wednesday at ANC!",
-    "description": "Wednesday, February 25, 2026, 9:00 AM – 1:00 PM, Sunshine Grille",
-    "image": "https://i.imgur.com/VWcRz2v.jpg"
-  },  
-  {
-    "title": "Black History Month Event!!",
-    "description": "Join us for ANC’s Black History Month Event! The Strength of Our Past, The Power of Our Future. Keynote Speaker: Dr. Sherita Willis. Wednesday, February 18, 2026, 10:00 AM–12:00 at the Adams/Vines Recital Hall",
-    "image": "https://i.imgur.com/ay9lRSW.jpg"
-  },  
-  {
-    "title": "Arkansas Steelmaking Bootcamp!",
-    "description": "Ready to forge your future in the steel industry? Register for the Arkansas Steelmaking Bootcamp! In just 2 weeks, we'll equip you with the skills needed for entry-level, high-paying steel industry jobs. Don't miss this opportunity to spark your career.",
-    "image": "https://i.imgur.com/e31Inka.jpg"
-  },   
-  {
-    "title": "ANC’s Valentine’s Day Celebration!",
-    "description": "ANC student clubs—Lifesavers and Lifeline Club—are teaming up to spread the love! Enjoy games, prizes, and sweet treats. Don’t miss the fun!",
-    "image": "https://i.imgur.com/ilebQ5C.jpg"
-  },   
-  {
-    "title": "ANC Campus Opening",
-    "description": "Please read the following graphic.",
-    "image": "https://i.imgur.com/TbhQCT5.jpg"
-  },   
-  {
-    "title": "ANC Campus Closure",
-    "description": "Please read the following graphic.",
-    "image": "https://i.imgur.com/v8Roxf0.jpg"
-  },   
-   {
-    "title": "ANC Campus Closure",
-    "description": "Out of an abundance of caution due to ice on campus, ANC will be closed Friday, January 30th. Please stay safe. ",
-    "image": "https://i.imgur.com/r9iRruL.jpg"
-  },   
-   {
-    "title": "ANC Campus Closure",
-    "description": "DUE TO INCLEMENT WEATHER, ALL ANC CAMPUSES WILL BE CLOSED WEDNESDAY, JANUARY 28TH & THURSDAY, JANUARY 29TH. STAY SAFE AND WARM!",
-    "image": "https://i.imgur.com/WYT2pHx.jpg"
-  },   
-  {
-    "title": "ANC Campus Closure",
-    "description": "DUE TO INCLEMENT WEATHER, ALL ANC CAMPUSES WILL BE CLOSED MONDAY, JANUARY 26TH & TUESDAY, JANUARY 27TH. STAY SAFE AND WARM!",
-    "image": "https://i.imgur.com/KewVJKP.jpg"
-  },   
-  {
-    "title": "Wellness Wednesday",
-    "description": "Stop by for fresh fruits and veggies, plus nutritional facts to support your health and weight-loss journey.",
-    "image": "https://i.imgur.com/16JM41d.jpg"
-  },   
-  {
-    "title": "LAST DAY to Register!",
-    "description": "Last day to register at Arkansas Northeastern College. If you’ve been waiting for the right moment—this is it. Let today be the day you take that step forward. Come by campus, call 870-838-2955, or visit www.anc.edu/register",
-    "image": "https://i.imgur.com/W56Pwii.jpg"
-  },   
-  {
-    "title": "2 Days Left to Register!",
-    "description": "Only 2 days left to register at Arkansas Northeastern College. This is your reminder that opportunities don’t wait forever—but you can still say yes today. Come by campus, call 870-838-2955, or visit www.anc.edu/register",
-    "image": "https://i.imgur.com/fRwcoxa.jpg"
-  },   
-  {
-    "title": "3 Days Left to Register!",
-    "description": "Only 3 days left to register at Arkansas Northeastern College. Classes are filling, and your next step is waiting. Don’t put it off—your future deserves action today. Come by campus, call 870-838-2955, or visit www.anc.edu/register",
-    "image": "https://i.imgur.com/HrAc86t.jpg"
-  },   
-  {
-    "title": "Bookstore News",
-    "description": "Tick tock…some things are endless. Your time before classes isn’t. Grab your course materials now!New, used, rental, digital, or Marketplace. Price match guarantee and free shipping to campus. Easy 11-day returns after classes start. Shop now at anc.ecampus.com before it's too late!",
-    "image": "https://i.imgur.com/xFEMbfs.jpg"
-  },   
-  {
-    "title": "Feed Your Brain",
-    "description": "Finals are here, and we’ve got the fuel you need.Join us at the Sunshine Grille on December 9 & 10 from 9am-1pm for a DIY snack bar featuring trail mix, popcorn, and smoothies. Come load up, recharge, and keep your brain running strong.",
-    "image": "https://i.imgur.com/9ey16aO.jpg"
-  },   
-  {
-    "title": "National Cookie Day",
-    "description": "Join us in the Sunshine Grille from 9-1!",
-    "image": "https://i.imgur.com/fUlcQ4E.jpg"
-  },   
-  {
-    "title": "Happy Thanksgiving!",
-    "description": "Happy Thanksgiving from all of us at ANC!",
-    "image": "https://i.imgur.com/SseJ0m8.jpg"
-  }, 
-  {
-    "title": "Turkey Bowling!",
-    "description": "Join us this Thursday, November 20, from 9AM–1PM just outside the Sunshine Grille for Turkey Bowling! Try your luck, have some laughs, and you might even snag a turkey or pie giveaway before the holiday.",
-    "image": "https://i.imgur.com/pVcWOLZ.jpg"
-  }, 
-  {
-    "title": "National Sundae Day",
-    "description": "Join us Tuesday, November 11, from 9AM–1PM for an ice cream bar piled high with all your favorite toppings.Make your morning a little sweeter—celebrate #NationalSundaeDay with us!☀️",
-    "image": "https://i.imgur.com/BOEIkCP.jpg"
-  }, 
-  {
-    "title": "The ANC Marketing Team continues to shine on the national stage!",
-    "description": "This year, James Hartley, Dean for Marketing & Digital Services, and Danny Graham, Creative Media & Marketing Specialist, brought home 10 national Education Digital Marketing Awards (EDMAwards) — competing against the nation’s best, including many who use large marketing firms.",
-    "image": "https://i.imgur.com/ewufh8Z.jpg"
-  }, 
-  {
-    "title": "Spring Registration",
-    "description": "Spring 2026 registration is happening now! Get your schedule set early and start the new year on the right track. Classes fill up fast, so don’t wait—come to campus, call 870-838-2955, or visit www.anc.edu/register",
-    "image": "https://i.imgur.com/vvAGCXF.jpg"
-  }, 
-  {
-    "title": "College Fair | Student Appreciation",
-    "description": "Join us Thursday, October 30, 2025, from 9 AM–1 PM at the ANC Wellness Center! 👉 College Fair (inside): Meet reps from colleges, universities, and military branches — open to the public! 🎡 Student Appreciation (outside): Fun inflatables, music, and food trucks! It’s a day for planning your future and celebrating the present. Don’t miss it!",
-    "image": "https://i.imgur.com/DvqhsgS.jpg"
-  }, 
-  {
-    "title": "Wear Pink!",
-    "description": "Join us for Breast cancer Awareness and Wear Pink",
-    "image": "https://i.imgur.com/MHf8rgs.jpg"
-  }, 
-  {
-    "title": "Wellness Wednesday",
-    "description": "Wellness Wednesday is back at the Sunshine Grille! 🌞 Join us on Wednesday, October 22, from 9am–1pm to sample a variety of protein shakes and learn more about their health benefits. It’s the perfect midweek boost—come taste, learn, and feel good!",
-    "image": "https://i.imgur.com/4hstcvA.jpg"
-  }, 
-  {
-    "title": "ANC Movie Night",
-    "description": "Movie Night is coming to the ANC Amphitheatre! Bring your friends and join us on Thursday, October 16 at 6:30pm for a showing of The Addams Family. We’ll have snacks ready, so all you need to bring is your best creepy, kooky, mysterious, and spooky vibes.",
-    "image": "https://i.imgur.com/wi4JwMp.jpg"
-  }, 
-  {
-    "title": "New Program Alert!",
-    "description": "Check it out!",
-    "image": "https://i.imgur.com/xMPc6Lo.jpg"
-  }, 
-  {
-    "title": "National Dessert Day",
-    "description": "National Dessert Day is calling your name! 🎂🍪🍫 Join us at the Sunshine Grille on Tuesday, October 14, from 9AM–1PM for dessert sampling. From cookies to cakes, there’s something sweet waiting for you!",
-    "image": "https://i.imgur.com/4Va1i7d.jpg"
-  }, 
-  {
-    "title": "Try it Tuesday | Fruit Riot",
-    "description": "Join us at the Sunshine Grille on Tuesday, October 7th, from 9am–1pm.",
-    "image": "https://i.imgur.com/4uLBlu6.jpg"
-  }, 
-  {
-    "title": "National Coffee Day",
-    "description": "Celebrate National Coffee Day with us at the Sunshine Grille on Monday, Sept. 29, from 9am–1pm.",
-    "image": "https://i.imgur.com/q3l57bO.jpg"
-  }, 
-  {
-    "title": "Wellness Wednesday!",
-    "description": "Join us at the Sunshine Grille on Sept. 24 from 9am–1pm for health tips and the chance to sample different protein bars. Come hungry to learn—and to taste test!",
-    "image": "https://i.imgur.com/wTegG7n.jpg"
-  }, 
-  {
-    "title": "Hispanic Heritage!",
-    "description": "Join us for a Drop-In!",
-    "image": "https://i.imgur.com/jdCqpPZ.jpg"
-  },  
-  {
-    "title": "Constitution Day",
-    "description": "Celebrate Constitution Day with us! 🎉 Stop by the Sunshine Grille on Wednesday, Sept. 17, from 9am–1pm. We’ll be serving up red, white & blue waffles!",
-    "image": "https://i.imgur.com/GyUKDsY.jpg"
-  },  
-  {
-    "title": "Picnic on the Lawn",
-    "description": "Join us on the ANC Front Lawn Monday & Tuesday, September 15–16, from 9am–1pm.",
-    "image": "https://i.imgur.com/3NgfP40.jpg"
-  },  
-  {
-    "title": "ANC Testing",
-    "description": "Find TEAS Testing dates and more at",
-    "image": "https://i.imgur.com/PzvRvUb.jpg",
-    "linkURL": "https://www.anc.edu/testingcenter"
-  },  
-  {
-    "title": "Try it Tuesday",
-    "description": "Come try poppi drink flavors!",
-    "image": "https://i.imgur.com/xAdTpTB.jpg"
-  },  
-  {
-    "title": "Blood Drive",
-    "description": "ANC Blood drive!",
-    "image": "https://i.imgur.com/oiGIVW4.jpg"
-  },  
-  {
-    "title": "Try it Tuesday | All Things Coconut",
-    "description": "It’s not summer without watermelon! Join us on the Front Lawn September 3–4 from 9am–1pm for ANC’s Watermelon Social. Come grab a slice!",
-    "image": "https://i.imgur.com/vpzsBBs.jpg"
-  },
-  {
-    "title": "Watermelon Social",
-    "description": "It’s not summer without watermelon! Join us on the Front Lawn September 3–4 from 9am–1pm for ANC’s Watermelon Social. Come grab a slice!",
-    "image": "https://i.imgur.com/5uhHDW6.jpg"
-  },
-  {
-    "title": "2025 ANC Intramurals",
-    "description": "Sign up for ANC Intramurals!",
-    "image": "https://i.imgur.com/DfdfK27.jpg"
-  },
-  {
-    "title": "New Program Alert!",
-    "description": "Get the skills that keep industry moving with our brand-new Industrial Maintenance program at Arkansas Northeastern College!",
-    "image": "https://i.imgur.com/JuMpy1K.jpg"
-  },
-  {
-    "title": "Attention Students!",
-    "description": "The ANC Sunroom now has the all new just released Madden NFL 26 for both PS5 & XBOX Series X. Come check it out!",
-    "image": "https://i.imgur.com/HAzLhtv.jpg"
-  },
-  {
-    "title": "ANC President Interview",
-    "description": "We’re proud to share that Arkansas Northeastern College President, Dr. Christopher Heigle, is featured in Arkansas Money & Politics!",
-    "image": "https://i.imgur.com/501DCAn.jpg",
-    "linkURL": "https://issuu.com/ayisaboutyou/docs/arkansas_money_politics_august_2025/34"
-  }
-]
+{
+  "items": [
+    {
+      "id": "252369546027_1833530482113679",
+      "title": "ANC President Dr. Chris Heigle shares how the college is preparing students for careers…",
+      "description": "ANC President Dr. Chris Heigle shares how the college is preparing students for careers in Arkansas’ steel industry.",
+      "image": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.30808-6/968786483_1854399289615884_4799092388779818971_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=xpKuMfxXwkYQ7kNvwGmyyH8&_nc_oc=AdoeHgRwxt0sp59JXSb_MpRYWTsjSnoIKNGhdfDT87K-LP6ahkC8-Z2u4iunkXA9XVQ&_nc_zt=23&_nc_ht=scontent-lga3-1.xx&edm=APyxFHYEAAAA&_nc_gid=wEvGIPUSL49r1yneoUQwBg&_nc_tpa=Q5bMBQLseQCi_jSTH3nFwGmxAp2pSI6t-osCbHjsYLGvOGG4KARb9A0Bvz6KNgT-P8bJ3Q7s7uk0xLd5W7g&oh=00_AQV6OLfgiGrF_0jdbQKOFtSeNY7gB-Po_BcP3g_vULO-HQ&oe=6B34694D",
+      "linkURL": "https://www.facebook.com/1838118018321592/posts/1833530482113679"
+    },
+    {
+      "id": "252369546027_1829689882497739",
+      "title": "The Arkansas Northeastern College Community Choir welcomed a nearly full house for its…",
+      "description": "The Arkansas Northeastern College Community Choir welcomed a nearly full house for its “Songs for the Holidays” concert on Thursday, December 17, 2026, in the A-Concourse of the John P. Sullins Administration Building.\n\nThe evening featured a wonderful selection of holiday music, along with special guest performances by the Blytheville High School Choir. Throughout the concert, meaningful moments were also taken to honor the memory of our longtime friend, Mike Fisher, celebrating his life and the lasting impact he had on so many.\n\nIt was a wonderful way to kick off the Christmas season, bringing our college and community together through the joy of music, fellowship, and remembrance.\n\nThank you to all of the talented performers and everyone who joined us for this special evening!",
+      "image": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.30808-6/936089606_1829599715840089_2452054557275677696_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=dPUCXnRN93oQ7kNvwEn93k0&_nc_oc=AdpJ0MNeo50DHI5GFQgDhLBtrQudycll4CNwFSMiDqOVfqjr9lptjSHFUMTnQXzairE&_nc_zt=23&_nc_ht=scontent-lga3-3.xx&edm=APyxFHYEAAAA&_nc_gid=wEvGIPUSL49r1yneoUQwBg&_nc_tpa=Q5bMBQIwtjtJq92UiOYOSEHNVWSLntevDkFgFSAATdgskwhpgGRMA-PHjIAmsyXmgkD5RoxL-cW3EKKGN50&oh=00_AQUIjNMPgOocfrMxXHFk1ZKHGG7RphcYUai7ebF5qhQOgQ&oe=6B3453C5",
+      "linkURL": "https://www.facebook.com/1838118018321592/posts/1829689882497739"
+    },
+    {
+      "id": "252369546027_1829592259174168",
+      "title": "𝗖𝗼𝗺𝗺𝘂𝗻𝗶𝘁𝘆 𝗥𝗲𝗹𝗮𝘁𝗶𝗼𝗻𝘀 𝗠𝗲𝗻𝘁𝗼𝗿𝗶𝗻𝗴 𝗣𝗿𝗼𝗴𝗿𝗮𝗺 𝗣𝗮𝗿𝘁𝗻𝗲𝗿𝘀 𝘄𝗶𝘁𝗵 𝗦𝘁𝘂𝗱𝗲𝗻𝘁 𝗔𝗺𝗯𝗮𝘀𝘀𝗮𝗱𝗼𝗿𝘀 𝘁𝗼 𝗦𝘂𝗽𝗽𝗼𝗿𝘁 𝗦𝘁𝘂𝗱…",
+      "description": "𝗖𝗼𝗺𝗺𝘂𝗻𝗶𝘁𝘆 𝗥𝗲𝗹𝗮𝘁𝗶𝗼𝗻𝘀 𝗠𝗲𝗻𝘁𝗼𝗿𝗶𝗻𝗴 𝗣𝗿𝗼𝗴𝗿𝗮𝗺 𝗣𝗮𝗿𝘁𝗻𝗲𝗿𝘀 𝘄𝗶𝘁𝗵 𝗦𝘁𝘂𝗱𝗲𝗻𝘁 𝗔𝗺𝗯𝗮𝘀𝘀𝗮𝗱𝗼𝗿𝘀 𝘁𝗼 𝗦𝘂𝗽𝗽𝗼𝗿𝘁 𝗦𝘁𝘂𝗱𝗲𝗻𝘁𝘀 𝗗𝘂𝗿𝗶𝗻𝗴 𝗙𝗶𝗻𝗮𝗹𝘀 𝗪𝗲𝗲𝗸\n\nCommunity Relations’ Mentoring Program partnered with the Student Ambassadors Program to distribute nutritious snacks from Arkansas Northeastern College’s (ANC) Ray’s Pantry to students during final exams week.\n\nSince 2016, ANC’s Mentoring Program has collaborated with dedicated community volunteers, faculty, and staff to ensure that students have access to trusted mentors who provide guidance, encouragement, and support as they pursue their degrees, certificates, and job training opportunities.\n\nThe Mentoring Program continues to demonstrate that student success is more than a vision—it is a commitment driven by strategic planning, meaningful relationships, and accountability. Through partnerships and intentional student support, ANC remains dedicated to helping students overcome challenges, stay focused on their educational goals, and achieve success.\n\n“Student success starts here!”",
+      "image": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.30808-6/934800718_1829591269174267_4058566274323178558_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=TMcT3hFKTu4Q7kNvwHPUQZo&_nc_oc=AdoKpEnMn1jWg2-XqmIP3zBRgz2cunqkzEq9B9BF6IFmLXXjNmfTQULUEIE086gCh44&_nc_zt=23&_nc_ht=scontent-lga3-1.xx&edm=APyxFHYEAAAA&_nc_gid=wEvGIPUSL49r1yneoUQwBg&_nc_tpa=Q5bMBQJ_kqbedbKwnQXrco4IOR5Uxoc0jrNlFj4k7XkM5i3b1BnkZcgR3Fzp3-pVNUsVNvC88i_3-GRUMPc&oh=00_AQWVQQjTB3NBqD0NftQGK1_dddcl4UhOvzqzOIf000CHpg&oe=6B3478F4",
+      "linkURL": "https://www.facebook.com/1838118018321592/posts/1829592259174168"
+    },
+    {
+      "id": "252369546027_1828442749289119",
+      "title": "ANC News",
+      "description": "",
+      "image": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.30808-6/935727204_1825812452885482_6019044879341038631_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=kLROum5BiagQ7kNvwGGKgGC&_nc_oc=Adp3iM0H9qSJlleFCH17qh9xfxNbHjrO2yD5F5coDEGO28OphYERZsyriVjt2zVRtG0&_nc_zt=23&_nc_ht=scontent-lga3-3.xx&edm=APyxFHYEAAAA&_nc_gid=wEvGIPUSL49r1yneoUQwBg&_nc_tpa=Q5bMBQJazOmTn1182W6D3CzeBmem9cbVXDTdwsebeM-jS5dejIZ0PibvDecexpC2iZZfum3YCMZz8I3Rc-E&oh=00_AQVolKlMgKe1281Aui4olleKo6jgcGupV6dPJBkruiYYIQ&oe=6B34782A",
+      "linkURL": "https://www.facebook.com/1838118018321592/posts/1828442749289119"
+    },
+    {
+      "id": "252369546027_1828412362625491",
+      "title": "A First for ANC's Office Management Program!",
+      "description": "Help us celebrate Drewnilla McDougal on an incredible achievement! Drewnilla earned her Microsoft Office Specialist (MOS) Excel Expert certification on her very first attempt. Even more exciting, she is the first student in the Office Management program to achieve MOS Excel Expert certification. This extraordinary milestone demonstrates her technical skills, determination, and commitment to excellence. As a proud mom of one, Drewnilla has worked hard to pursue her education and build a brighter future for herself and her son, Aasin. Her career goals include working in human resources or office management while continuing to grow professionally. Her advice to other students? Don't overthink it! Keep moving forward, manage your time, and believe in yourself. Her first-attempt success is proof that preparation and perseverance pay off.\nWe are incredibly proud of Drewnilla and the example she is setting for her son, her fellow students, and everyone working toward a goal. Congratulations, Drewnilla! You've made history in our Office Management program, and we can't wait to see what you accomplish next!",
+      "image": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.30808-6/936059674_1828265925973468_5503699692843239498_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=whF1z9QsVEgQ7kNvwHby6F5&_nc_oc=Adp3HyG90y3NkYNn_ruLJoIdS3ntgQgybAcvTQBHQrInlxwM_H7t5bLVR3icImXg5wg&_nc_zt=23&_nc_ht=scontent-lga3-1.xx&edm=APyxFHYEAAAA&_nc_gid=wEvGIPUSL49r1yneoUQwBg&_nc_tpa=Q5bMBQKN8eMZwdkn2OVisyc8iYBkedtyEtwGgJH-bLWJaOOy2VEww6ltKkxyCA5YjVqxv3jV6bQ8K3TZqk4&oh=00_AQWAHkaRGFox9HU0nbdxOjr8WA_S-9J6abZbWpHXeGoa6w&oe=6B344A58",
+      "linkURL": "https://www.facebook.com/1838118018321592/posts/1828412362625491"
+    },
+    {
+      "id": "252369546027_1825987259534668",
+      "title": "ANC News",
+      "description": "",
+      "image": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.30808-6/935988193_1826001702866557_4851272054316612956_n.jpg?stp=c0.0.1583.1583a_dst-jpg_s720x720_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=1abd25&_nc_ohc=f6O6t7pj0pEQ7kNvwGQA97R&_nc_oc=Adqk8k8rMgo9mfqRiBWWPqy8tT4Zohl6e8KNwPLvcFRDno1iRi3pugOX8ifTHLzbq4I&_nc_zt=23&_nc_ht=scontent-lga3-1.xx&edm=APyxFHYEAAAA&_nc_gid=wEvGIPUSL49r1yneoUQwBg&_nc_tpa=Q5bMBQIIQi33AmFPUSNLGJ-UanivvL3tMKwrbwjR1V7v0HVin-Ms3IBpXPu2AhCtgsGL3uhJnEpis7i9D8M&oh=00_AQVQAOuTxBFDlGtqZt3Qholc_XSIpgfljFAYH790JK-2Kw&oe=6B34448A",
+      "linkURL": "https://www.facebook.com/1838118018321592/posts/1825987259534668"
+    },
+    {
+      "id": "252369546027_1825929889540405",
+      "title": "Help us celebrate Ty’Asia King of Blytheville, Arkansas, on an outstanding accomplishme…",
+      "description": "Help us celebrate Ty’Asia King of Blytheville, Arkansas, on an outstanding accomplishment! Ty’Asia earned a PERFECT score of 90/90 on the WorkKeys Applied Math assessment—an incredible milestone that reflects her dedication, knowledge, and hard work! Even more impressive, Ty’Asia achieved Platinum Level in ALL THREE WorkKeys assessments! 🏆\n\nCurrently pursuing her Associate Degree in Computer Information Systems at Arkansas Northeastern College, Ty’Asia is already putting her skills to work as an Information Service Technician at NIBCO. With plans to earn a bachelor’s degree in computer science and pursue leadership in the IT field, she is building an exciting future.\n\nBeyond her academic and professional accomplishments, Ty’Asia is driven by her faith and her desire to set a powerful example for her children—showing them the importance of perseverance, commitment, and trusting God along the journey.\n\nCongratulations, Ty’Asia! Keep reaching, keep believing, and keep making your mark!",
+      "image": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.30808-6/934051410_1826287426171318_2761849465441574813_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=rtmzDEJAp38Q7kNvwHxBIgg&_nc_oc=AdpDy_HTw0sZ5dklmFHB-61OLdxXy3mi6SyWaCMlhChpqInuf0uzfYBZKtzpQWfKlIc&_nc_zt=23&_nc_ht=scontent-lga3-2.xx&edm=APyxFHYEAAAA&_nc_gid=wEvGIPUSL49r1yneoUQwBg&_nc_tpa=Q5bMBQKfZ3ERM7yWqjLdNmfZG4ZRCjvV8rI7i2WV2wA8Mk-4b9Gr_NQsR4gPkdgYvYKRhQiPItun8XiVDD8&oh=00_AQWgjGF_wzbFytK8rEeNfW6XmE7t6_7uZsQ7JV2eXV6Pmg&oe=6B344CCA",
+      "linkURL": "https://www.facebook.com/1838118018321592/posts/1825929889540405"
+    },
+    {
+      "id": "252369546027_1825823729551021",
+      "title": "The Lifeline Student Outreach Club would like to extend a sincere thank you to everyone…",
+      "description": "The Lifeline Student Outreach Club would like to extend a sincere thank you to everyone who generously donated to our food drive in support of the local food pantry. Thanks to your kindness and generosity, we collected over 600 pounds of food!",
+      "image": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.30808-6/936536169_1826288796171181_6509160520606551316_n.jpg?stp=dst-jpg_s720x720_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=aQ5nPSi1rDoQ7kNvwH7taZx&_nc_oc=AdoKVCWllCUic4bBihuTPQVfcHv5uTrK1-iCi1H2KKt5s0yyoV4i40J0P2OVFsYow8Q&_nc_zt=23&_nc_ht=scontent-lga3-1.xx&edm=APyxFHYEAAAA&_nc_gid=wEvGIPUSL49r1yneoUQwBg&_nc_tpa=Q5bMBQJr8i-ffeptG-3JT6GS3MdBycFW7tYITzQuxyStnRKm-2EdQ6W8K0bOOm8XzhT66Jz0tXMDunOu_Fw&oh=00_AQWlTdLCMsR_S2wbsoIwSzf2Pbpu1WI1UCsogBVnuUZejA&oe=6B346C6F",
+      "linkURL": "https://www.facebook.com/1838118018321592/posts/1825823729551021"
+    },
+    {
+      "id": "252369546027_1824761159657278",
+      "title": "📚 Finals week can be stressful! Take a well-deserved break with Wellness Wednesday: Ref…",
+      "description": "📚 Finals week can be stressful! Take a well-deserved break with Wellness Wednesday: Reflect & Rest on December 16. Slow down, recharge, and give yourself a moment to breathe as the semester comes to a close.\n\n📍 Briggs/Sebaugh Wellness Center\n⏰ Drop-in: 10am-2pm",
+      "image": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.30808-6/906860706_1788765379923523_3070079959380158749_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=syZgTJTZ6z4Q7kNvwF47uLB&_nc_oc=AdryWBcc9mLFmP52YmZ6XDDJ92FVgJbrUK7qiYVhVa6hSeL-4dG3iGAxIP85LS7Drx0&_nc_zt=23&_nc_ht=scontent-lga3-3.xx&edm=APyxFHYEAAAA&_nc_gid=wEvGIPUSL49r1yneoUQwBg&_nc_tpa=Q5bMBQLHixfL0f2mTzNWJpx-wJatBkfn4EQ5KxJ2ikLIfT05mWjckcRYMMec4Ioxh-Wdwh9GVcdb6hghh00&oh=00_AQUxcvmn3g-2ily9LpZDPsAMPhcKrI6x7BHjLlFaqgA6tQ&oe=6B345411",
+      "linkURL": "https://www.facebook.com/1838118018321592/posts/1824761159657278"
+    },
+    {
+      "id": "252369546027_1819900056810055",
+      "title": "Members of the Arts and Sciences Division at Arkansas Northeastern College had the oppo…",
+      "description": "Members of the Arts and Sciences Division at Arkansas Northeastern College had the opportunity today to tour the National Cold War Center’s impressive collection of Berlin Wall segments in Blytheville. It was a wonderful opportunity to experience a tangible piece of world history right here in our community.",
+      "image": "https://scontent-lga3-3.xx.fbcdn.net/v/t39.30808-6/944552208_1819899880143406_3453459738406354863_n.jpg?stp=cp1_dst-jpg_p720x720_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=3_rckHNL5IAQ7kNvwHxQVHJ&_nc_oc=Adq_ZlPIvnasOx2hSawAPbR0PwzeaafYoyntymKP1KdLeyUK1oYi6M2b02q1L__uEt4&_nc_zt=23&_nc_ht=scontent-lga3-3.xx&edm=APyxFHYEAAAA&_nc_gid=wEvGIPUSL49r1yneoUQwBg&_nc_tpa=Q5bMBQISPbJFvMofAlDvih7Yv-GljJTdZRZTulLJ_pMklsNV4XKNcgi2_sdV9Mcx8zVqUwIn8oGh05Rrul4&oh=00_AQWH0sAMMlwBWvr_PKal5jgUdAQMO3EhKLgvM1qCwxD9eg&oe=6B346578",
+      "linkURL": "https://www.facebook.com/1838118018321592/posts/1819900056810055"
+    },
+    {
+      "id": "252369546027_1819654060167988",
+      "title": "ANC News",
+      "description": "",
+      "image": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.30808-6/925776622_1810925001040894_5484086067653438796_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=SMpeHfpB2wQQ7kNvwH6xiv1&_nc_oc=Adqn9dYHsi2lyxsd6NwPBS7mbt_dtKX_VDft9BkOYKUkvtBBIfQjILtW50aMiAFxzTQ&_nc_zt=23&_nc_ht=scontent-lga3-2.xx&edm=APyxFHYEAAAA&_nc_gid=wEvGIPUSL49r1yneoUQwBg&_nc_tpa=Q5bMBQLPMEStMiFmSh-maq18orQou4dwzloJairnUbYUVL0zODJhKk8g-4fkd5eqUtuic9dQmmKkMxxYvZI&oh=00_AQX0AhOCW15WI2kCB31N1lVUeXW_bnwQsZNkONNZwAe6Rg&oe=6B3466C9",
+      "linkURL": "https://www.facebook.com/1838118018321592/posts/1819654060167988"
+    },
+    {
+      "id": "252369546027_1818459890287405",
+      "title": "𝗔𝗿𝗸𝗮𝗻𝘀𝗮𝘀 𝗡𝗼𝗿𝘁𝗵𝗲𝗮𝘀𝘁𝗲𝗿𝗻 𝗖𝗼𝗹𝗹𝗲𝗴𝗲 𝗪𝗲𝗹𝗱𝗶𝗻𝗴 𝗣𝗿𝗼𝗴𝗿𝗮𝗺",
+      "description": "Throughout the fall semester, students have been developing and strengthening their skills in Shielded Metal Arc Welding (SMAW) and Blueprint Reading. They applied the knowledge and skills they gained to independently fabricate a project from start to finish using a blueprint.\nStudents also had the opportunity to earn their AWS Welder Qualification in SMAW using both E7018 and E6010 electrodes, as well as obtain their NCCER Certification. These accomplishments demonstrate their dedication, hard work, and growth in the welding program while helping prepare them for future career opportunities in the welding industry.\nWe would also like to extend a special thank you to Strong Hand Tools for their generous donation of tools to our Welding Program. Their contribution has provided our students with valuable hands-on resources, allowing them to further develop their welding skills, gain practical experience, and grow in their craft.\n𝗝𝗼𝘀𝗵𝘂𝗮 𝗪𝗮𝗿𝗱 - American Welding Society Welder Qualification on 3G Open Root SMAW\n𝗟𝗼𝗴𝗮𝗻 𝗟𝗮𝗻𝗱𝗿𝘆 - NCCER Core\n𝗔𝗿𝗺𝗼𝗻 𝗕𝗼𝗿𝗻𝗱𝘀 - NCCER Core\n𝗚𝗿𝗮𝘆𝘀𝗼𝗻 𝗪𝗲𝗹𝗹𝘀 - NCCER Core\n𝗞𝗮𝗺𝗮𝗿𝗶 𝗠𝗮𝗻𝗴𝘂𝗺 - NCCER Core",
+      "image": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.30808-6/924660652_1818459330287461_7067962623464218611_n.jpg?stp=cp1_dst-jpg_s960x960_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=5tbCg-XeWwYQ7kNvwF_Qfuw&_nc_oc=AdrrYy62W08R8l82loY6FTvV4JCK2GzWVeWXUqT8XInMxpKLoigE1qmeDCYp-_ErgtM&_nc_zt=23&_nc_ht=scontent-lga3-2.xx&edm=APyxFHYEAAAA&_nc_gid=wEvGIPUSL49r1yneoUQwBg&_nc_tpa=Q5bMBQI5UmW-sPjUGQM3SSoxnPZiXAKHxtc6Y8kibVSN80v12GTSAG-ZXTiBoRwCwu-Hd3KV5BSQC8SV0Is&oh=00_AQVhn9r6QARBEFu7CIMca6kjrTN3ROecdOSakcdSgHgr3Q&oe=6B345536",
+      "linkURL": "https://www.facebook.com/1838118018321592/posts/1818459890287405"
+    },
+    {
+      "id": "252369546027_1818350046965056",
+      "title": "ANC News",
+      "description": "",
+      "image": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.30808-6/923140112_1797818162351578_8395704074412600735_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=b1X3NSL0YokQ7kNvwF1fD1e&_nc_oc=Adr-jBnOQm9FsNG6DjZZFHT3fVmdyebWfPokhz7rbTBNxjKxpadVuGmOi8id6fJklzg&_nc_zt=23&_nc_ht=scontent-lga3-1.xx&edm=APyxFHYEAAAA&_nc_gid=wEvGIPUSL49r1yneoUQwBg&_nc_tpa=Q5bMBQL99wtZNxNGmE8DJOuR8kI8zVWVULfwuRR-X6o_l65YRaCvORgasVNFGQuLVIA8UnnG96am0ZTh7jk&oh=00_AQUFOcX84sEDGTHrdudgzDtErAvNF8FRwE_mSdvH6bqo_A&oe=6B346840",
+      "linkURL": "https://www.facebook.com/1838118018321592/posts/1818350046965056"
+    },
+    {
+      "id": "252369546027_1817190960414298",
+      "title": "ANC News",
+      "description": "",
+      "image": "https://scontent-lga3-1.xx.fbcdn.net/v/t39.30808-6/921836091_1817190847080976_2377859709325313132_n.jpg?stp=dst-jpg_p720x720_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=N3IuLsIz22cQ7kNvwEfE3xb&_nc_oc=AdpLilhB7aJeYCohW0pmJPa45wnqmM_GokSLa2L04PYd8be1W2Maz2uTsoBKiIUpHLE&_nc_zt=23&_nc_ht=scontent-lga3-1.xx&edm=APyxFHYEAAAA&_nc_gid=wEvGIPUSL49r1yneoUQwBg&_nc_tpa=Q5bMBQIi80vNq1pxdIidp8WqdskpAl29qXTweqP1epQb9Qo6xEM4xB5rrIJWc5ybRWfKPLHXFB5_Y0zTFAE&oh=00_AQXtLmGp-xkdWqYp_rlVwbXgp3-pDTnJ6HgXEuxxZo8XpA&oe=6B3456F2",
+      "linkURL": "https://www.facebook.com/1838118018321592/posts/1817190960414298"
+    },
+    {
+      "id": "252369546027_1817124310420963",
+      "title": "Come join us in the Sunshine Grille for National Brownie Day! We are here until 1:00.",
+      "description": "",
+      "image": "https://scontent-lga3-2.xx.fbcdn.net/v/t39.30808-6/921628023_1817124020420992_6128453127618209833_n.jpg?stp=dst-jpg_s1080x2048_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=at-PAPLIMwkQ7kNvwFgFqdz&_nc_oc=AdpxdEkr5rJfRt7g6L35t9cJsS6Fr_Gp-MyB6WlbhWSoFA9gXscQqg9PR43_0IwORsg&_nc_zt=23&_nc_ht=scontent-lga3-2.xx&edm=APyxFHYEAAAA&_nc_gid=wEvGIPUSL49r1yneoUQwBg&_nc_tpa=Q5bMBQIGYgSasuCW6JOoEVgnO8lFtrPV2WOs8avaicWf3ixkXdNE4S6Bb1ndMfhOnufQ-2RWIxMuI2dewAU&oh=00_AQX-a3vLLwQb1MvluqxnkXPy1jLsEWt4IU-F29A1rUB4PQ&oe=6B346B5F",
+      "linkURL": "https://www.facebook.com/1838118018321592/posts/1817124310420963"
+    }
+  ]
+}
